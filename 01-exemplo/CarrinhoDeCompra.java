@@ -1,5 +1,10 @@
-// O carrinho de compras não precisa saber como o cálculo é feito,
-// ele apenas executa a estratégia que foi injetada nele.
+/**
+ * 3. O Contexto (Quem utiliza as estratégias)
+ * 
+ * O carrinho de compras não precisa saber como o cálculo é feito, 
+ * ele apenas executa a estratégia que foi injetada nele. 
+ */
+
 public class CarrinhoDeCompra {
     private EstrategiaFrete estrategiaFrete;
     private double pesoTotal = 2.5; // peso em kg simulado.
