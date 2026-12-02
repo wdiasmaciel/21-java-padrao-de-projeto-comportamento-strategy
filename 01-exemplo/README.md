@@ -7,7 +7,7 @@ git add . && git commit -m "Exemplo" && git push
 # Compilar
 
 ```bash
-javac *
+javac *.java
 ```
 
 # Executar:
